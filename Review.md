@@ -1,0 +1,6 @@
+
+在软件行业，**Review**可译**检查**<sup>examined</sup>。<sup class="sup" data-title="A process or meeting during which a software product is examined by a project personnel, managers, users, customers, user representatives, or other interested parties for comment or approval">[[wiki]](https://en.wikipedia.org/wiki/Software_review)</sup>
+
+## 例句
+
+- Could you help me to review the code？

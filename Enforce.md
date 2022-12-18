@@ -1,0 +1,14 @@
+
+
+
+> To avoid filling up master’s disk, a retention policy is enforced<sup>[[原文]](https://kubernetes.io/docs/tasks/debug-application-cluster/events-stackdriver/)</sup>
+
+译：为了避免占满主节点的磁盘被，我们需要确保开启<u>保留策略</u>。
+
+> enforce coding standards
+
+译：确保编码遵循标准
+
+> enforce a law
+
+译：确保遵循法律

@@ -1,0 +1,6 @@
+
+
+**Leverage**用作动词时可译成 **<u>活用</u>**。[^1] 例如， Kubernetes文档中有一段内容 “<u>Kubernetes generally leverages standard RESTful terminology to describe the API concepts</u>”[^2]，可译成， Kubernetes 广泛地活用了标准的RESTful术语进行描述API概念。
+
+[1]: https://eow.alc.co.jp/search?q=leverage	"leverage - 英辞郎 "
+[2]: https://kubernetes.io/docs/reference/using-api/api-concepts/	"Kubernetes API Concepts"

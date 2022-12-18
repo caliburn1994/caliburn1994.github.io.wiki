@@ -1,0 +1,9 @@
+
+在 Cambridge 词典里，pipeline是这样描述的：
+
+> a very [long](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/long) [large](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/large) [tube](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/tube), often [underground](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/underground), through which [liquid](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/liquid) or [gas](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/gas) can [flow](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/flow) for [long](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/long) [distances](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/distance)
+>
+> （常指鋪設在地下的）管道，管線
+
+pipeline 指的是管道。而流水线是指 assembly line。**国内有部分的翻译是错误的。**
+
